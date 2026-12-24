@@ -21,7 +21,8 @@
 - **Firebase:** Authentication · Firestore security rules · Hosting
 - **Testing:** Jest · Supertest · Vitest · node:test
 - **Mobile:** React Native · Expo · EAS
-- **AI:** LLM API in production (schema-validated output, timeouts, fallbacks) · Claude Code and ChatGPT as daily dev tools
+- **AI in Dirs:** LLM API in production (schema-validated output, timeouts, fallbacks)
+- **AI tools I use:** Claude Code and ChatGPT, every day. I check their output with tests and review before I ship it.
 - **DevOps:** Docker · Kubernetes · Kustomize · GitHub Actions · Trivy · Render · automated backups with restore testing
 - **Also:** Java · C++ (OOP, from university)
 - **Learning now:** Python (FastAPI) · Angular · Argo CD · Terraform · Google Cloud (GKE) · C# · ASP.NET Core
