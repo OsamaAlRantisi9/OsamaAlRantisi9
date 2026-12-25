@@ -22,12 +22,14 @@
 - **Databases:** MongoDB · SQL Server (T-SQL, stored procedures, transactions) · Cloud Firestore
 - **Frontend:** React · Vite · Redux Toolkit · SASS · RTL & Arabic/English i18n
 - **Firebase:** Authentication · Firestore security rules · Hosting
-- **Testing:** Jest · Supertest · Vitest · node:test
-- **Mobile:** React Native · Expo · EAS
+- **Testing:** Jest · Supertest · Vitest · node:test · Postman
+- **Mobile:** React Native · Expo · EAS · Apple In-App Purchase
+- **Services:** Cloudinary (media) · Brevo (email)
+- **Team work and tools:** Agile · Jira · code reviews · Git · Visual Studio
 - **AI in Dirs:** LLM API in production (schema-validated output, timeouts, fallbacks)
 - **AI tools I use:** Claude Code and ChatGPT, every day. I check their output with tests and review before I ship it.
 - **DevOps:** Docker · Kubernetes · Kustomize · GitHub Actions · Trivy · Render · automated backups with restore testing
-- **Also:** Java · C++ (OOP, from university)
+- **Also:** Java · C++ (OOP, from university) · Excel
 - **Learning now:** Java (Spring Boot) · Flutter (Dart) · Python (FastAPI) · Angular · Argo CD · Terraform · Google Cloud (GKE) · C# · ASP.NET Core
 
 ### 📫 Reach me
