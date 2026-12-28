@@ -10,6 +10,7 @@
 ### 🧪 Projects
 - **[kalimat](https://github.com/OsamaAlRantisi9/kalimat)** ([live](https://kalimat-ddd34.web.app)): Arabic vocabulary flashcards for learners of Levantine and FusHa, with spaced repetition, a light/dark toggle that remembers the learner's choice, a Start over button that resets progress in one batch, an admin panel, and Firestore security rules that check ownership and validate every write. Built with React, SASS and Firebase.
 - **[kalimat-tests](https://github.com/OsamaAlRantisi9/kalimat-tests)**: a learning project in Playwright and TypeScript: 88 automated tests for Kalimat, in the browser (desktop and phone screens) and on the database rules. They found two real bugs, now fixed, and caught all 26 changes I made to break the app on purpose. Includes the test cases and the bug reports.
+- **[whatsapp-inbox-api](https://github.com/OsamaAlRantisi9/whatsapp-inbox-api)**: a learning project in Node.js, TypeScript, PostgreSQL and Redis: it receives signed WhatsApp webhooks, saves each message once and sorts it in a background worker with a language model, or with keywords when the model fails. 58 tests, and CI starts the whole system with Docker Compose.
 - **[dirs-booking-api](https://github.com/OsamaAlRantisi9/dirs-booking-api)**: the booking core of Dirs rebuilt in C# with ASP.NET Core 8, EF Core and SQL Server. One conditional update claims a slot and a filtered unique index backs it up, so two patients can never book the same slot; integration tests fire 20 parallel bookings at one slot.
 - **[therapy-booking-api](https://github.com/OsamaAlRantisi9/therapy-booking-api)**: a Laravel API for booking therapy sessions, with race-safe booking, payment webhooks verified by HMAC and applied exactly once, and unpaid bookings that expire on their own. CI runs the tests on SQLite and MySQL 8.
 - **[loyalty-stamps-api](https://github.com/OsamaAlRantisi9/loyalty-stamps-api)**: a learning project in Java 21 and Spring Boot: digital stamp cards for shops. One receipt counts once and one full card gives one reward, even when 20 requests arrive together. CI runs the tests on H2 and MySQL 8.
@@ -31,7 +32,7 @@
 - **AI tools I use:** Claude Code and ChatGPT, every day. I check their output with tests and review before I ship it.
 - **DevOps:** Docker · Kubernetes · Kustomize · GitHub Actions · Trivy · Render · automated backups with restore testing
 - **Also:** Java · C++ (OOP, from university) · Excel
-- **Learning now:** Playwright · Java (Spring Boot) · Flutter (Dart) · Python (FastAPI) · Angular · Argo CD · Terraform · Google Cloud (GKE) · C# · ASP.NET Core
+- **Learning now:** PostgreSQL · Redis (BullMQ) · Playwright · Java (Spring Boot) · Flutter (Dart) · Python (FastAPI) · Angular · Argo CD · Terraform · Google Cloud (GKE) · C# · ASP.NET Core
 
 ### 📫 Reach me
 [LinkedIn](https://www.linkedin.com/in/osama-alrantisi-a605b5241) · osama1492003@gmail.com · Open to junior full-stack, backend, mobile and DevOps roles
